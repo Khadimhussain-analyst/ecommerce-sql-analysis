@@ -38,7 +38,7 @@ payments
 |order\_items|Line items; stores price at time of purchase|
 |payments|Payment method and amount per order|
 
-Includes primary/foreign keys, `CHECK` constraints, indexes, and a reusable view `v\\\\\\\_order\\\\\\\_totals`.
+Includes primary/foreign keys, `CHECK` constraints, indexes, and a reusable view `v_order_totals`.
 
 ## How to Run
 
