@@ -7,19 +7,14 @@ An end-to-end SQL project that models an online store and answers real business 
 **Project Structure**
 ecommerce-sql-analysis
 sql&#x09;
+	
 	01_schema.sql          
-
-02_seed_data.sql       
+	02_seed_data.sql       
 	03_analysis_queries.sql
-
 scripts/
-generate_data.py       
-
+	generate_data.py       
 run_all.sh              
-
 README.md
-
-
 
 ## Database Design
 
